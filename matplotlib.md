@@ -1,0 +1,1 @@
+matplotlib is a plotting package for creating publication-quality plots. It has interactive features like zooming and panning. It can export graphics to all of the common vector and raster formats: PDF, SVG, JPG, PNG, etc.
